@@ -1,0 +1,65 @@
+candidate_label,parameter_name,patch_class_id,scope,value,evidence,notes
+WT,bind_weight,background_non_epitope,candidate_patch,0.0,Stage7-9 AF3 summaries,Non-binding background
+WT,bind_weight,wt_core_patch,candidate_patch,0.62,WT AF3 contact union,Highest WT-local binding preference
+WT,bind_weight,wt_support_patch,candidate_patch,0.44,WT AF3 contact union,WT support occupancy preference
+WT,bind_weight,alt_core_patch,candidate_patch,0.10,WT vs alternative contrast,Low alternative-core affinity
+WT,bind_weight,alt_support_patch,candidate_patch,0.08,WT vs alternative contrast,Low alternative-support affinity
+WT,bind_weight,alt_rim_support_patch,candidate_patch,0.06,WT vs alternative contrast,Low alternative-rim affinity
+WT,stabilize_weight,background_non_epitope,candidate_patch,0.0,Model assumption,Non-binding background
+WT,stabilize_weight,wt_core_patch,candidate_patch,0.66,WT AF3 stability,Strong WT-core stabilization
+WT,stabilize_weight,wt_support_patch,candidate_patch,0.38,WT AF3 stability,WT-support stabilization
+WT,stabilize_weight,alt_core_patch,candidate_patch,0.18,WT vs alternative contrast,Weak alternative-core stabilization
+WT,stabilize_weight,alt_support_patch,candidate_patch,0.14,WT vs alternative contrast,Weak alternative-support stabilization
+WT,stabilize_weight,alt_rim_support_patch,candidate_patch,0.10,WT vs alternative contrast,Weak alternative-rim stabilization
+WT,persistence,,candidate_global,0.84,WT top baseline,Reference persistence
+WT,transient_decay,,candidate_global,0.25,Model assumption,Moderate transient failure rate
+WT,support_synergy,,candidate_global,0.34,WT broad support logic,WT support coupling
+WT,noise_scale,,candidate_global,0.10,Model assumption,Reference noise
+spg3_024,bind_weight,background_non_epitope,candidate_patch,0.0,Stage7 AF3 summaries,Non-binding background
+spg3_024,bind_weight,wt_core_patch,candidate_patch,0.14,Stage7 alternative family,Weak WT-core preference
+spg3_024,bind_weight,wt_support_patch,candidate_patch,0.09,Stage7 alternative family,Weak WT-support preference
+spg3_024,bind_weight,alt_core_patch,candidate_patch,0.54,Stage7 AF3 contact union,Alternative-core engagement
+spg3_024,bind_weight,alt_support_patch,candidate_patch,0.42,Stage7 AF3 contact union,Broader alternative-support engagement
+spg3_024,bind_weight,alt_rim_support_patch,candidate_patch,0.30,Stage7 AF3 contact union,Moderate rim-support engagement
+spg3_024,stabilize_weight,background_non_epitope,candidate_patch,0.0,Model assumption,Non-binding background
+spg3_024,stabilize_weight,wt_core_patch,candidate_patch,0.12,Stage7 alternative family,Weak WT-core stabilization
+spg3_024,stabilize_weight,wt_support_patch,candidate_patch,0.08,Stage7 alternative family,Weak WT-support stabilization
+spg3_024,stabilize_weight,alt_core_patch,candidate_patch,0.56,Stage7 AF3 stability,Alternative-core stabilization
+spg3_024,stabilize_weight,alt_support_patch,candidate_patch,0.36,Stage7 AF3 stability,Moderate support stabilization
+spg3_024,stabilize_weight,alt_rim_support_patch,candidate_patch,0.26,Stage7 AF3 stability,Moderate rim stabilization
+spg3_024,persistence,,candidate_global,0.72,Stage7 broader comparator,Less persistent than p9c_052
+spg3_024,transient_decay,,candidate_global,0.34,Model assumption,Broader less committed behavior
+spg3_024,support_synergy,,candidate_global,0.46,Stage7 local maturation logic,Moderate support coupling
+spg3_024,noise_scale,,candidate_global,0.18,Model assumption,Broader/noisier exploratory behavior
+p9c_052,bind_weight,background_non_epitope,candidate_patch,0.0,Stage9 AF3 summaries,Non-binding background
+p9c_052,bind_weight,wt_core_patch,candidate_patch,0.12,Stage9 alternative family,Weak WT-core preference
+p9c_052,bind_weight,wt_support_patch,candidate_patch,0.08,Stage9 alternative family,Weak WT-support preference
+p9c_052,bind_weight,alt_core_patch,candidate_patch,0.61,Stage9 AF3 contact union,Strongest designed alternative-core preference
+p9c_052,bind_weight,alt_support_patch,candidate_patch,0.34,Stage9 AF3 contact union,Support contributes but should not dominate spatial spread
+p9c_052,bind_weight,alt_rim_support_patch,candidate_patch,0.24,Stage9 AF3 contact union,Rim support is meaningful but secondary to core locking
+p9c_052,stabilize_weight,background_non_epitope,candidate_patch,0.0,Model assumption,Non-binding background
+p9c_052,stabilize_weight,wt_core_patch,candidate_patch,0.10,Stage9 alternative family,Weak WT-core stabilization
+p9c_052,stabilize_weight,wt_support_patch,candidate_patch,0.08,Stage9 alternative family,Weak WT-support stabilization
+p9c_052,stabilize_weight,alt_core_patch,candidate_patch,0.66,Stage9 AF3 stability,Strongest designed alternative-core stabilization
+p9c_052,stabilize_weight,alt_support_patch,candidate_patch,0.28,Stage9 AF3 stability,Support should reinforce the core more than occupy space on its own
+p9c_052,stabilize_weight,alt_rim_support_patch,candidate_patch,0.20,Stage9 AF3 stability,Rim support should stay secondary to core occupancy
+p9c_052,persistence,,candidate_global,0.82,Stage9 near-WT AF3 stability,High persistence among designed candidates
+p9c_052,transient_decay,,candidate_global,0.22,Model assumption,More committed local engagement
+p9c_052,support_synergy,,candidate_global,0.72,Stage7-9 FR support logic,Strongest support coupling in the designed set
+p9c_052,noise_scale,,candidate_global,0.09,Model assumption,Compact less noisy behavior
+Test1,bind_weight,background_non_epitope,candidate_patch,0.0,Hidden baseline,Non-binding background
+Test1,bind_weight,wt_core_patch,candidate_patch,0.12,Hidden baseline,Weak WT-core preference
+Test1,bind_weight,wt_support_patch,candidate_patch,0.08,Hidden baseline,Weak WT-support preference
+Test1,bind_weight,alt_core_patch,candidate_patch,0.49,Hidden baseline,Intermediate alternative-core preference
+Test1,bind_weight,alt_support_patch,candidate_patch,0.38,Hidden baseline,Intermediate alternative-support preference
+Test1,bind_weight,alt_rim_support_patch,candidate_patch,0.28,Hidden baseline,Intermediate rim-support preference
+Test1,stabilize_weight,background_non_epitope,candidate_patch,0.0,Hidden baseline,Non-binding background
+Test1,stabilize_weight,wt_core_patch,candidate_patch,0.10,Hidden baseline,Weak WT-core stabilization
+Test1,stabilize_weight,wt_support_patch,candidate_patch,0.08,Hidden baseline,Weak WT-support stabilization
+Test1,stabilize_weight,alt_core_patch,candidate_patch,0.52,Hidden baseline,Intermediate alternative-core stabilization
+Test1,stabilize_weight,alt_support_patch,candidate_patch,0.34,Hidden baseline,Intermediate alternative-support stabilization
+Test1,stabilize_weight,alt_rim_support_patch,candidate_patch,0.24,Hidden baseline,Intermediate rim-support stabilization
+Test1,persistence,,candidate_global,0.78,Hidden baseline,Intermediate persistence
+Test1,transient_decay,,candidate_global,0.28,Hidden baseline,Intermediate transient decay
+Test1,support_synergy,,candidate_global,0.48,Hidden baseline,Intermediate support coupling
+Test1,noise_scale,,candidate_global,0.12,Hidden baseline,Intermediate noise

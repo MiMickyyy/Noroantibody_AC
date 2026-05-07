@@ -1,0 +1,26 @@
+{
+  "source_root": "/Users/mickysmacbookpro/Downloads/Norovirus",
+  "copy_mode": false,
+  "aliases": {
+    "vp1_sequence_file": {
+      "original_path": "/Users/mickysmacbookpro/Downloads/Norovirus/VP1.prot",
+      "alias_path": "/Users/mickysmacbookpro/Downloads/Norovirus/data/raw/sanitized/VP1.prot",
+      "was_renamed": false
+    },
+    "p_domain_dimer_sequence_file": {
+      "original_path": "/Users/mickysmacbookpro/Downloads/Norovirus/P-domain dimer.prot",
+      "alias_path": "/Users/mickysmacbookpro/Downloads/Norovirus/data/raw/sanitized/P-domain_dimer.prot",
+      "was_renamed": true
+    },
+    "nanobody_sequence_file": {
+      "original_path": "/Users/mickysmacbookpro/Downloads/Norovirus/Nanobody.fa",
+      "alias_path": "/Users/mickysmacbookpro/Downloads/Norovirus/data/raw/sanitized/Nanobody.fa",
+      "was_renamed": false
+    },
+    "nanobody_framework_pdb_file": {
+      "original_path": "/Users/mickysmacbookpro/Downloads/Norovirus/Nanobody.pdb",
+      "alias_path": "/Users/mickysmacbookpro/Downloads/Norovirus/data/raw/sanitized/Nanobody.pdb",
+      "was_renamed": false
+    }
+  }
+}

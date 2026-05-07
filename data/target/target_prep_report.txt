@@ -1,0 +1,15 @@
+Target Preparation Report
+========================
+
+Input structure: /Users/mickysmacbookpro/Downloads/Norovirus/data/raw/5IYN_bio1.pdb
+Full cleaned target: /Users/mickysmacbookpro/Downloads/Norovirus/data/target/antigen_full_cleaned_AB.pdb
+Cropped target: /Users/mickysmacbookpro/Downloads/Norovirus/data/target/antigen_top_cap_cropped_AB.pdb
+Crop full-length window: 285-445
+Hotspot context radius: 10.0 A
+
+Final kept residue ranges (structure numbering):
+- Chain A: 283-449
+- Chain B: 283-449
+
+Warnings:
+- Full cleaned target had duplicate/altloc atoms; sanitized for RFantibody compatibility (dropped_altloc=46, dropped_duplicates=0).

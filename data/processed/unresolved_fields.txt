@@ -1,0 +1,9 @@
+inputs.nanobody_framework_pdb_file
+tools.rfdiffusion_prefix
+tools.proteinmpnn_prefix
+tools.rf2_prefix
+checkpoints.rfdiffusion_weights
+checkpoints.proteinmpnn_weights
+checkpoints.rf2_weights
+vm.gpu_and_driver
+vm.cuda

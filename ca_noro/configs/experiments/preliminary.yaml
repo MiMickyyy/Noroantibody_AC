@@ -1,0 +1,27 @@
+global:
+  n_steps: 180
+  update_mode: synchronous
+  neighborhood: moore
+  boundary_mode: finite
+  refractory_steps: 2
+  global_noise_scale: 0.12
+  steric_penalty: 0.12
+  crowding_threshold: 3
+  same_patch_bonus: 0.03
+  wt_support_bonus: 0.18
+  alt_support_bonus: 0.20
+  alt_rim_bonus: 0.24
+baseline:
+  n_replicates: 24
+  seed: 22501
+compactness:
+  candidates: [spg3_024, p9c_052]
+support_sensitivity:
+  n_replicates: 24
+  seed: 22502
+  alt_support_scale: 0.0
+  alt_rim_scale: 0.0
+noise_robustness:
+  n_replicates: 12
+  seed: 22503
+  noise_offsets: [-0.03, 0.0, 0.03]

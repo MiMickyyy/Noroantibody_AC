@@ -1,0 +1,49 @@
+patch_classes:
+  - id: background_non_epitope
+    code: 0
+    display_name: Background
+    family: background
+    binding_competent: false
+    default_state: background
+    residue_group: []
+    notes: Non-binding surface
+  - id: wt_core_patch
+    code: 1
+    display_name: WT Core
+    family: wt
+    binding_competent: true
+    default_state: open
+    residue_group: [B47, B48, B49, B50, B51, B52, B53, B54, B238, B239, B240, B241]
+    notes: WT-preferred core CDR1 patch
+  - id: wt_support_patch
+    code: 2
+    display_name: WT Support
+    family: wt
+    binding_competent: true
+    default_state: open
+    residue_group: [B46, B94, B98, C8, C256, C290]
+    notes: WT support shell
+  - id: alt_core_patch
+    code: 3
+    display_name: Alt Core
+    family: alt_core
+    binding_competent: true
+    default_state: open
+    residue_group: [B217, B218, B219, C121, C122, C124]
+    notes: Test1-derived alternative anchor patch
+  - id: alt_support_patch
+    code: 4
+    display_name: Alt Support
+    family: alt_support
+    binding_competent: true
+    default_state: open
+    residue_group: [C123, C148, C150, C151]
+    notes: Alternative support basin
+  - id: alt_rim_support_patch
+    code: 5
+    display_name: Alt Rim Support
+    family: alt_rim
+    binding_competent: true
+    default_state: open
+    residue_group: [B73, B74, B75, B147]
+    notes: FR/rim support strip

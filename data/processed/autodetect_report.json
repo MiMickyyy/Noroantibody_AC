@@ -1,0 +1,124 @@
+{
+  "detected_at": "2026-03-16 13:26:05",
+  "runtime": {
+    "os": "macOS-10.16-x86_64-i386-64bit",
+    "python": "3.9.7",
+    "env": "conda:base",
+    "cuda": null,
+    "driver": null,
+    "nvidia_gpu": null
+  },
+  "rfantibody_repo": "/Users/mickysmacbookpro/Downloads/Norovirus/data/framework/external/RFantibody",
+  "chain_detection": {
+    "complex_structure": "/Users/mickysmacbookpro/Downloads/Norovirus/fold_2026_03_12_12_19_model_0.cif",
+    "nanobody_alias": "/Users/mickysmacbookpro/Downloads/Norovirus/data/raw/sanitized/Nanobody.fa",
+    "detected_chain": "C",
+    "chain_in_cdr_config": "C",
+    "nanobody_length": 121
+  },
+  "framework_input": {
+    "nanobody_framework_pdb_file": "",
+    "exists": false
+  },
+  "scan_roots": [
+    "/Users/mickysmacbookpro/Downloads/Norovirus",
+    "/Users/mickysmacbookpro/Downloads",
+    "/Users/mickysmacbookpro/code",
+    "/Users/mickysmacbookpro/PycharmProjects"
+  ],
+  "tooling_detected": {
+    "execute_real_tools": false,
+    "rfdiffusion": {
+      "command_prefix": [],
+      "run_cwd": null,
+      "detected_mode": "unresolved"
+    },
+    "proteinmpnn": {
+      "command_prefix": [],
+      "run_cwd": null,
+      "detected_mode": "unresolved"
+    },
+    "rf2": {
+      "command_prefix": [],
+      "run_cwd": null,
+      "detected_mode": "unresolved"
+    }
+  },
+  "tool_detection_evidence": {
+    "rfdiffusion": [],
+    "proteinmpnn": [],
+    "rf2": []
+  },
+  "checkpoints_detected": {
+    "rfdiffusion_weights": null,
+    "proteinmpnn_weights": null,
+    "rf2_weights": null
+  },
+  "cli_args_reference": {
+    "rfdiffusion": {
+      "entrypoint": "rfantibody.cli.inference:rfdiffusion",
+      "required": [
+        "--target",
+        "--framework"
+      ],
+      "common": [
+        "--output",
+        "--output-quiver",
+        "--num-designs",
+        "--design-loops",
+        "--hotspots",
+        "--weights",
+        "--diffuser-t",
+        "--final-step",
+        "--deterministic",
+        "--no-trajectory",
+        "--extra"
+      ]
+    },
+    "proteinmpnn": {
+      "entrypoint": "rfantibody.cli.inference:proteinmpnn",
+      "required": [
+        "--input-dir or --input-quiver"
+      ],
+      "common": [
+        "--output-dir",
+        "--output-quiver",
+        "--loops",
+        "--seqs-per-struct",
+        "--temperature",
+        "--weights",
+        "--omit-aas",
+        "--augment-eps",
+        "--deterministic",
+        "--debug",
+        "--allow-x"
+      ]
+    },
+    "rf2": {
+      "entrypoint": "rfantibody.cli.inference:rf2",
+      "required": [
+        "--input-pdb/--input-dir/--input-quiver/--input-json",
+        "--output-dir or --output-quiver"
+      ],
+      "common": [
+        "--num-recycles",
+        "--weights",
+        "--seed",
+        "--cautious",
+        "--hotspot-show-prop",
+        "--extra"
+      ]
+    }
+  },
+  "unresolved_fields": [
+    "inputs.nanobody_framework_pdb_file",
+    "tools.rfdiffusion_prefix",
+    "tools.proteinmpnn_prefix",
+    "tools.rf2_prefix",
+    "checkpoints.rfdiffusion_weights",
+    "checkpoints.proteinmpnn_weights",
+    "checkpoints.rf2_weights",
+    "vm.gpu_and_driver",
+    "vm.cuda"
+  ]
+}

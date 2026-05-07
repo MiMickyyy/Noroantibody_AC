@@ -1,0 +1,11 @@
+primary_candidates:
+  - WT
+  - spg3_024
+  - p9c_052
+hidden_benchmarks:
+  - Test1
+candidate_roles:
+  WT: WT-like reference
+  spg3_024: broader alternative-pose comparator
+  p9c_052: compact alternative-pose candidate
+  Test1: hidden internal benchmark

@@ -1,0 +1,67 @@
+{
+  "full_cleaned_target": "/Users/mickysmacbookpro/Downloads/Norovirus/data/target/antigen_full_cleaned_AB.pdb",
+  "cropped_target": "/Users/mickysmacbookpro/Downloads/Norovirus/data/target/antigen_top_cap_cropped_AB.pdb",
+  "chain_ids": [
+    "A",
+    "B"
+  ],
+  "crop_window_full_length": [
+    285,
+    445
+  ],
+  "hotspot_context_radius_angstrom": 10.0,
+  "crop_ranges_structure_resnum": {
+    "A": [
+      [
+        283,
+        449
+      ]
+    ],
+    "B": [
+      [
+        283,
+        449
+      ]
+    ]
+  },
+  "hotspot_full_length_union": [
+    294,
+    297,
+    298,
+    368,
+    372,
+    374,
+    391,
+    394,
+    443
+  ],
+  "mapping_rows": 609,
+  "full_clean_sanitize_stats": {
+    "atoms_in": 9103,
+    "atoms_kept": 9057,
+    "dropped_altloc": 46,
+    "dropped_duplicate_atom_records": 0,
+    "dropped_hetatm": 0,
+    "dropped_anisou": 0,
+    "dropped_malformed": 0,
+    "residues_total": 609,
+    "residues_missing_backbone": 0
+  },
+  "cropped_sanitize_stats": {
+    "atoms_in": 4864,
+    "atoms_kept": 4864,
+    "dropped_altloc": 0,
+    "dropped_duplicate_atom_records": 0,
+    "dropped_hetatm": 0,
+    "dropped_anisou": 0,
+    "dropped_malformed": 0,
+    "residues_total": 332,
+    "residues_missing_backbone": 0
+  },
+  "warnings": [
+    "Full cleaned target had duplicate/altloc atoms; sanitized for RFantibody compatibility (dropped_altloc=46, dropped_duplicates=0)."
+  ],
+  "p_domain_sequence_name": "P-domain_dimer",
+  "p_domain_length": 306,
+  "vp1_length": 539
+}

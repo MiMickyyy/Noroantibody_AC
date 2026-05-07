@@ -1,0 +1,54 @@
+phases:
+  phase0_smoke:
+    description: "End-to-end smoke test on 1 campaign x 1 H1 x 1 H3"
+    campaign_count: 1
+    h1_delta_subset: [0]
+    h3_delta_subset: [0]
+    backbones_per_combination: 1
+    sequences_per_backbone: 1
+  phase1_coarse_pilot:
+    description: "45 combinations, 8 backbones each, 1 sequence per backbone"
+    campaign_count: all
+    h1_delta_subset: all
+    h3_delta_subset: all
+    backbones_per_combination: 8
+    sequences_per_backbone: 1
+  phase2_focused_pilot:
+    description: "Top 8 combinations from phase1, 25 backbones each, 2 seq per backbone"
+    input_from_phase: phase1_coarse_pilot
+    input_top_combinations: 8
+    backbones_per_combination: 25
+    sequences_per_backbone: 2
+  phase3_main_campaign:
+    description: "Top 2 combinations from phase2, 150 backbones each, 2 seq per backbone"
+    input_from_phase: phase2_focused_pilot
+    input_top_combinations: 2
+    backbones_per_combination: 150
+    sequences_per_backbone: 2
+  phase4_h2_refine:
+    description: "H2 sequence-only optimization for top 25 phase3 candidates"
+    input_from_phase: phase3_main_campaign
+    input_top_candidates: 25
+    h2_variants_per_candidate: 4
+  phase5_cdr1_rescue_pilot:
+    description: "CDR1 rescue pilot from two AF3 5/5-pass parents (2x3 conditions, 50 backbones, 1 seq each)"
+    input_from_phase: phase4_h2_refine
+    backbones_per_combination: 50
+    sequences_per_backbone: 1
+  phase6_cdr1_rescue_main:
+    description: "CDR1 rescue expansion on selected best condition(s) (default 1 condition, 300 backbones, 2 seq each)"
+    input_from_phase: phase5_cdr1_rescue_pilot
+    backbones_per_combination: 300
+    sequences_per_backbone: 2
+  phase_next_test1_local_maturation:
+    description: "Test1-centered local maturation (Branch A/B, fixed-backbone local sequence redesign, RF2-only)"
+    input_from_phase: phase6_cdr1_rescue_main
+    candidates_per_branch: 50
+  phase_next_champion_narrow50:
+    description: "Champion-consensus narrowed local maturation (single line, 50 candidates, RF2-only)"
+    input_from_phase: phase_next_test1_local_maturation
+    candidates_total: 50
+  phase9_test1_local_maturation_expand150:
+    description: "Phase9: return to Phase7 Test1 dual-branch local maturation conditions, 150 candidates per branch (RF2-only)"
+    input_from_phase: phase_next_champion_narrow50
+    candidates_per_branch: 150

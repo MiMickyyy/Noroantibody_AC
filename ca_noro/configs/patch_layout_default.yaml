@@ -1,0 +1,53 @@
+layout_id: default_stage9_bridge_layout
+grid_shape: [48, 48]
+background_class: background_non_epitope
+regions:
+  - patch_class: wt_support_patch
+    shape: rect
+    r0: 6
+    r1: 20
+    c0: 5
+    c1: 21
+  - patch_class: wt_support_patch
+    shape: rect
+    r0: 10
+    r1: 18
+    c0: 21
+    c1: 24
+  - patch_class: wt_core_patch
+    shape: rect
+    r0: 9
+    r1: 17
+    c0: 8
+    c1: 19
+  - patch_class: wt_core_patch
+    shape: rect
+    r0: 12
+    r1: 15
+    c0: 19
+    c1: 22
+  - patch_class: alt_rim_support_patch
+    shape: rect
+    r0: 10
+    r1: 17
+    c0: 27
+    c1: 39
+  - patch_class: alt_core_patch
+    shape: rect
+    r0: 17
+    r1: 28
+    c0: 28
+    c1: 39
+  - patch_class: alt_support_patch
+    shape: rect
+    r0: 28
+    r1: 37
+    c0: 30
+    c1: 41
+  - patch_class: alt_support_patch
+    shape: rect
+    r0: 24
+    r1: 30
+    c0: 25
+    c1: 30
+notes: Hand-built first-pass patch layout preserving separate WT and alternative binding neighborhoods.
